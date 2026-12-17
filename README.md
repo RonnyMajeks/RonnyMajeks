@@ -69,7 +69,7 @@ An academic productivity platform designed to help students organise and manage 
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=RonnyMajakes&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=RonnyMajeks&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
