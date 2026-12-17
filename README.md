@@ -21,7 +21,7 @@ Passionate about software development, innovation, problem-solving and building 
   <a href="mailto:ronnylegend45@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/RonnyMajakes">
+  <a href="https://github.com/RonnyMajeks">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
   </a>
 </p>
@@ -31,7 +31,7 @@ Passionate about software development, innovation, problem-solving and building 
 ## 🛠️ Tech Stack & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,cs,python,html,css,js,react,bootstrap,mysql,git,github,vscode,visualstudio" />
+  <img src="https://skillicons.dev/icons?i=java,cs,python,html,css,js,,mysql,git,github,vscode,visualstudio" />
 </p>
 
 ---
@@ -62,8 +62,8 @@ An academic productivity platform designed to help students organise and manage 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=RonnyMajakes&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RonnyMajakes&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=RonnyMajeks&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RonnyMajeks&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 🔥 Contribution Streak
